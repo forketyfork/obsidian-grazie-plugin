@@ -124,7 +124,7 @@ export class GrazieSettingTab extends PluginSettingTab {
 		new Setting(containerEl).setName("Service settings").setHeading();
 
 		new Setting(containerEl)
-			.setName("Enable MLEC service") // eslint-disable-line obsidianmd/ui/sentence-case -- abbreviation
+			.setName("Enable MLEC service")
 			.setDesc("Machine learning error correction service")
 			.addToggle(toggle =>
 				toggle.setValue(this.plugin.settings.enabledServices.mlec).onChange(async value => {
